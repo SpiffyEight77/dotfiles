@@ -6,3 +6,7 @@ python = "3.14.4"
 
 [settings.npm]
 package_manager = "pnpm"
+
+[env]
+PNPM_HOME = "{{env.HOME}}/.local/share/pnpm"
+_.path = ["{{env.HOME}}/.local/share/pnpm"]
